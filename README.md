@@ -47,6 +47,7 @@
 | [0621-task-scheduler](https://github.com/psgktp18-rgb/leet_code/tree/main/0621-task-scheduler/) | Medium |
 | [0704-binary-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0704-binary-search/) | Easy |
 | [0706-design-hashmap](https://github.com/psgktp18-rgb/leet_code/tree/main/0706-design-hashmap/) | Easy |
+| [0735-asteroid-collision](https://github.com/psgktp18-rgb/leet_code/tree/main/0735-asteroid-collision/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/psgktp18-rgb/leet_code/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
 | [0821-shortest-distance-to-a-character](https://github.com/psgktp18-rgb/leet_code/tree/main/0821-shortest-distance-to-a-character/) | Easy |
@@ -310,6 +311,7 @@
 | [0020-valid-parentheses](https://github.com/psgktp18-rgb/leet_code/tree/main/0020-valid-parentheses/) | Easy |
 | [0094-binary-tree-inorder-traversal](https://github.com/psgktp18-rgb/leet_code/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0496-next-greater-element-i](https://github.com/psgktp18-rgb/leet_code/tree/main/0496-next-greater-element-i/) | Easy |
+| [0735-asteroid-collision](https://github.com/psgktp18-rgb/leet_code/tree/main/0735-asteroid-collision/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -348,6 +350,7 @@
 | [0054-spiral-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/psgktp18-rgb/leet_code/tree/main/0067-add-binary/) | Easy |
 | [0258-add-digits](https://github.com/psgktp18-rgb/leet_code/tree/main/0258-add-digits/) | Easy |
+| [0735-asteroid-collision](https://github.com/psgktp18-rgb/leet_code/tree/main/0735-asteroid-collision/) | Medium |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
