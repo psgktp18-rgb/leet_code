@@ -20,6 +20,7 @@
 | [0055-jump-game](https://github.com/psgktp18-rgb/leet_code/tree/main/0055-jump-game/) | Medium |
 | [0056-merge-intervals](https://github.com/psgktp18-rgb/leet_code/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/psgktp18-rgb/leet_code/tree/main/0066-plus-one/) | Easy |
+| [0078-subsets](https://github.com/psgktp18-rgb/leet_code/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/psgktp18-rgb/leet_code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/psgktp18-rgb/leet_code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -142,6 +143,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/psgktp18-rgb/leet_code/tree/main/0067-add-binary/) | Easy |
+| [0078-subsets](https://github.com/psgktp18-rgb/leet_code/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/psgktp18-rgb/leet_code/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/psgktp18-rgb/leet_code/tree/main/0191-number-of-1-bits/) | Easy |
@@ -313,6 +315,7 @@
 | [0039-combination-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/psgktp18-rgb/leet_code/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/psgktp18-rgb/leet_code/tree/main/0051-n-queens/) | Hard |
+| [0078-subsets](https://github.com/psgktp18-rgb/leet_code/tree/main/0078-subsets/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/psgktp18-rgb/leet_code/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0494-target-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0494-target-sum/) | Medium |
