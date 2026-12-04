@@ -1,20 +1,17 @@
 class Solution:
-    def partition(self, s: str) -> list[list[str]]:
-        res = []
-        path = []
+    def partition(self, s: str) -> List[List[str]]:
+        ans = []
 
-        def backtrack(start):
-            if start == len(s):
-                res.append(path[:])
+        def solve(s, path):
+            if s == "":
+                ans.append(path)
                 return
 
-            for end in range(start, len(s)):
-                sub = s[start:end+1]
+            for i in range(1, len(s) + 1):
+                sub = s[:i]
 
                 if sub == sub[::-1]:
-                    path.append(sub)
-                    backtrack(end + 1)
-                    path.pop()
+                    solve(s[i:], path + [sub])
 
-        backtrack(0)
-        return res
+        solve(s, [])
+        return ans
