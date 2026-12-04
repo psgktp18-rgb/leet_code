@@ -1,14 +1,18 @@
 class Solution:
     def minFallingPathSum(self, matrix: List[List[int]]) -> int:
         n = len(matrix)
-        dp = matrix[0][:]
+        dp = [[0] * n for _ in range(n)]
+
+        dp[0] = matrix[0][:]
 
         for i in range(1, n):
-            temp = [0] * n
-
             for j in range(n):
-                temp[j] = matrix[i][j] + min(dp[max(0, j-1):j+2])
+                up = dp[i-1][j]
 
-            dp = temp
+                left = dp[i-1][max(0, j-1)]
 
-        return min(dp)
+                right = dp[i-1][min(n-1, j+1)]
+
+                dp[i][j] = matrix[i][j] + min(up, left, right)
+
+        return min(dp[-1])
