@@ -1,16 +1,12 @@
 class Solution:
-    def nextGreaterElement(self, nums1: list[int], nums2: list[int]) -> list[int]:
-        ans = []
+    def nextGreaterElement(self, nums1: List[int], nums2: List[int]) -> List[int]:
+        stack = []
+        d = {}
 
-        for i in nums1:
-            k = nums2.index(i)
-            greater = -1
+        for i in nums2:
+            while stack and i > stack[-1]:
+                d[stack.pop()] = i
 
-            for j in range(k+1, len(nums2)):
-                if nums2[j] > i:
-                    greater = nums2[j]
-                    break
+            stack.append(i)
 
-            ans.append(greater)
-
-        return ans
+        return [d.get(i, -1) for i in nums1]
