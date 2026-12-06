@@ -21,6 +21,7 @@
 | [0056-merge-intervals](https://github.com/psgktp18-rgb/leet_code/tree/main/0056-merge-intervals/) | Medium |
 | [0066-plus-one](https://github.com/psgktp18-rgb/leet_code/tree/main/0066-plus-one/) | Easy |
 | [0078-subsets](https://github.com/psgktp18-rgb/leet_code/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/psgktp18-rgb/leet_code/tree/main/0088-merge-sorted-array/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/psgktp18-rgb/leet_code/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -215,6 +216,7 @@
 | [0020-valid-parentheses](https://github.com/psgktp18-rgb/leet_code/tree/main/0020-valid-parentheses/) | Easy |
 | [0065-valid-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0065-valid-number/) | Hard |
 | [0067-add-binary](https://github.com/psgktp18-rgb/leet_code/tree/main/0067-add-binary/) | Easy |
+| [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0125-valid-palindrome](https://github.com/psgktp18-rgb/leet_code/tree/main/0125-valid-palindrome/) | Easy |
 | [0131-palindrome-partitioning](https://github.com/psgktp18-rgb/leet_code/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0139-word-break](https://github.com/psgktp18-rgb/leet_code/tree/main/0139-word-break/) | Medium |
@@ -320,6 +322,7 @@
 | [0046-permutations](https://github.com/psgktp18-rgb/leet_code/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/psgktp18-rgb/leet_code/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/psgktp18-rgb/leet_code/tree/main/0078-subsets/) | Medium |
+| [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/psgktp18-rgb/leet_code/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0494-target-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0494-target-sum/) | Medium |
@@ -332,6 +335,7 @@
 | ------- | ------- |
 | [0048-rotate-image](https://github.com/psgktp18-rgb/leet_code/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0054-spiral-matrix/) | Medium |
+| [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0221-maximal-square](https://github.com/psgktp18-rgb/leet_code/tree/main/0221-maximal-square/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -453,6 +457,7 @@
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/psgktp18-rgb/leet_code/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
