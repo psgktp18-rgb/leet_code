@@ -3,7 +3,7 @@ class Solution:
         if not digits:
             return []
 
-        phone = {
+        d = {
             "2": "abc",
             "3": "def",
             "4": "ghi",
@@ -14,17 +14,15 @@ class Solution:
             "9": "wxyz"
         }
 
-        ans = []
+        ans = [""]
 
-        def backtrack(index, path):
-            if index == len(digits):
-                ans.append(path)
-                return
+        for i in digits:
+            temp = []
 
-            letters = phone[digits[index]]
+            for j in ans:
+                for k in d[i]:
+                    temp.append(j + k)
 
-            for ch in letters:
-                backtrack(index + 1, path + ch)
+            ans = temp
 
-        backtrack(0, "")
         return ans
