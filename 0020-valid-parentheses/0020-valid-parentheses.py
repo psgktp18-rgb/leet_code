@@ -2,9 +2,9 @@ class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
 
-        for ch in s:
-            if ch == '(' or ch == '{' or ch == '[':
-                stack.append(ch)
+        for i in s:
+            if i in "([{":
+                stack.append(i)
 
             else:
                 if not stack:
@@ -12,11 +12,13 @@ class Solution:
 
                 top = stack.pop()
 
-                if ch == ')' and top != '(':
+                if i == ")" and top != "(":
                     return False
-                if ch == '}' and top != '{':
+
+                if i == "]" and top != "[":
                     return False
-                if ch == ']' and top != '[':
+
+                if i == "}" and top != "{":
                     return False
 
         return len(stack) == 0
