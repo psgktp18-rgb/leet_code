@@ -11,6 +11,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/psgktp18-rgb/leet_code/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/psgktp18-rgb/leet_code/tree/main/0027-remove-element/) | Easy |
 | [0035-search-insert-position](https://github.com/psgktp18-rgb/leet_code/tree/main/0035-search-insert-position/) | Easy |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0039-combination-sum/) | Medium |
 | [0041-first-missing-positive](https://github.com/psgktp18-rgb/leet_code/tree/main/0041-first-missing-positive/) | Hard |
 | [0046-permutations](https://github.com/psgktp18-rgb/leet_code/tree/main/0046-permutations/) | Medium |
@@ -73,6 +74,7 @@
 | [0012-integer-to-roman](https://github.com/psgktp18-rgb/leet_code/tree/main/0012-integer-to-roman/) | Medium |
 | [0013-roman-to-integer](https://github.com/psgktp18-rgb/leet_code/tree/main/0013-roman-to-integer/) | Easy |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0041-first-missing-positive](https://github.com/psgktp18-rgb/leet_code/tree/main/0041-first-missing-positive/) | Hard |
 | [0139-word-break](https://github.com/psgktp18-rgb/leet_code/tree/main/0139-word-break/) | Medium |
 | [0141-linked-list-cycle](https://github.com/psgktp18-rgb/leet_code/tree/main/0141-linked-list-cycle/) | Easy |
@@ -319,6 +321,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0017-letter-combinations-of-a-phone-number/) | Medium |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0039-combination-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0039-combination-sum/) | Medium |
 | [0046-permutations](https://github.com/psgktp18-rgb/leet_code/tree/main/0046-permutations/) | Medium |
 | [0051-n-queens](https://github.com/psgktp18-rgb/leet_code/tree/main/0051-n-queens/) | Hard |
@@ -334,6 +337,7 @@
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0048-rotate-image](https://github.com/psgktp18-rgb/leet_code/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0054-spiral-matrix/) | Medium |
 | [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
@@ -401,6 +405,7 @@
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 | [0051-n-queens](https://github.com/psgktp18-rgb/leet_code/tree/main/0051-n-queens/) | Hard |
 ## Bracket Sequences
 | Problem Name | Difficulty |
@@ -536,4 +541,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/psgktp18-rgb/leet_code/tree/main/0496-next-greater-element-i/) | Easy |
+## Dancing Links
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
 <!---LeetCode Topics End-->
