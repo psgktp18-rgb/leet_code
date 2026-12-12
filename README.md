@@ -64,6 +64,7 @@
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/psgktp18-rgb/leet_code/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/psgktp18-rgb/leet_code/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/psgktp18-rgb/leet_code/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Hash Table
@@ -128,6 +129,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/psgktp18-rgb/leet_code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/psgktp18-rgb/leet_code/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -144,6 +146,7 @@
 | [0455-assign-cookies](https://github.com/psgktp18-rgb/leet_code/tree/main/0455-assign-cookies/) | Easy |
 | [0621-task-scheduler](https://github.com/psgktp18-rgb/leet_code/tree/main/0621-task-scheduler/) | Medium |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -265,6 +268,7 @@
 | [0455-assign-cookies](https://github.com/psgktp18-rgb/leet_code/tree/main/0455-assign-cookies/) | Easy |
 | [0621-task-scheduler](https://github.com/psgktp18-rgb/leet_code/tree/main/0621-task-scheduler/) | Medium |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/psgktp18-rgb/leet_code/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
