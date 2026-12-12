@@ -31,6 +31,7 @@
 | [0169-majority-element](https://github.com/psgktp18-rgb/leet_code/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/psgktp18-rgb/leet_code/tree/main/0189-rotate-array/) | Medium |
 | [0198-house-robber](https://github.com/psgktp18-rgb/leet_code/tree/main/0198-house-robber/) | Medium |
+| [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0217-contains-duplicate](https://github.com/psgktp18-rgb/leet_code/tree/main/0217-contains-duplicate/) | Easy |
 | [0219-contains-duplicate-ii](https://github.com/psgktp18-rgb/leet_code/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0221-maximal-square](https://github.com/psgktp18-rgb/leet_code/tree/main/0221-maximal-square/) | Medium |
@@ -345,6 +346,7 @@
 | [0048-rotate-image](https://github.com/psgktp18-rgb/leet_code/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0054-spiral-matrix/) | Medium |
 | [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
+| [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0221-maximal-square](https://github.com/psgktp18-rgb/leet_code/tree/main/0221-maximal-square/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -375,6 +377,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
 ## Database
@@ -471,6 +474,7 @@
 | [0079-word-search](https://github.com/psgktp18-rgb/leet_code/tree/main/0079-word-search/) | Medium |
 | [0094-binary-tree-inorder-traversal](https://github.com/psgktp18-rgb/leet_code/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
+| [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -549,4 +553,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/psgktp18-rgb/leet_code/tree/main/0037-sudoku-solver/) | Hard |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 <!---LeetCode Topics End-->
