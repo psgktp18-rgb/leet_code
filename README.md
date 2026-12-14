@@ -55,6 +55,7 @@
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
 | [0821-shortest-distance-to-a-character](https://github.com/psgktp18-rgb/leet_code/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
 | [0980-unique-paths-iii](https://github.com/psgktp18-rgb/leet_code/tree/main/0980-unique-paths-iii/) | Hard |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/psgktp18-rgb/leet_code/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/psgktp18-rgb/leet_code/tree/main/1652-defuse-the-bomb/) | Easy |
@@ -350,6 +351,7 @@
 | [0221-maximal-square](https://github.com/psgktp18-rgb/leet_code/tree/main/0221-maximal-square/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
+| [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
 | [0980-unique-paths-iii](https://github.com/psgktp18-rgb/leet_code/tree/main/0980-unique-paths-iii/) | Hard |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/psgktp18-rgb/leet_code/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 ## Memoization
@@ -380,6 +382,7 @@
 | [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
+| [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -476,6 +479,7 @@
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
+| [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
