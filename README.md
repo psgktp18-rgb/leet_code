@@ -61,6 +61,7 @@
 | [1652-defuse-the-bomb](https://github.com/psgktp18-rgb/leet_code/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1720-decode-xored-array](https://github.com/psgktp18-rgb/leet_code/tree/main/1720-decode-xored-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/psgktp18-rgb/leet_code/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [1992-find-all-groups-of-farmland](https://github.com/psgktp18-rgb/leet_code/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/psgktp18-rgb/leet_code/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/psgktp18-rgb/leet_code/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
@@ -359,6 +360,7 @@
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
 | [0980-unique-paths-iii](https://github.com/psgktp18-rgb/leet_code/tree/main/0980-unique-paths-iii/) | Hard |
+| [1992-find-all-groups-of-farmland](https://github.com/psgktp18-rgb/leet_code/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/psgktp18-rgb/leet_code/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/psgktp18-rgb/leet_code/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 ## Memoization
@@ -390,6 +392,7 @@
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
 | [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/psgktp18-rgb/leet_code/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -487,6 +490,7 @@
 | [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
+| [1992-find-all-groups-of-farmland](https://github.com/psgktp18-rgb/leet_code/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
