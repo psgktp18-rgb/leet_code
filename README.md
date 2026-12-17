@@ -69,6 +69,7 @@
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/psgktp18-rgb/leet_code/tree/main/3342-find-minimum-time-to-reach-last-room-ii/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/psgktp18-rgb/leet_code/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/psgktp18-rgb/leet_code/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Hash Table
@@ -439,6 +440,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/psgktp18-rgb/leet_code/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/psgktp18-rgb/leet_code/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
