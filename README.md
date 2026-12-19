@@ -393,6 +393,7 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0112-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0542-01-matrix](https://github.com/psgktp18-rgb/leet_code/tree/main/0542-01-matrix/) | Medium |
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
@@ -486,6 +487,7 @@
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0112-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0112-path-sum/) | Easy |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/psgktp18-rgb/leet_code/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Depth-First Search
@@ -495,6 +497,7 @@
 | [0094-binary-tree-inorder-traversal](https://github.com/psgktp18-rgb/leet_code/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0112-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/psgktp18-rgb/leet_code/tree/main/0200-number-of-islands/) | Medium |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0934-shortest-bridge](https://github.com/psgktp18-rgb/leet_code/tree/main/0934-shortest-bridge/) | Medium |
@@ -506,6 +509,7 @@
 | [0100-same-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0100-same-tree/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/psgktp18-rgb/leet_code/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
+| [0112-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0112-path-sum/) | Easy |
 | [0257-binary-tree-paths](https://github.com/psgktp18-rgb/leet_code/tree/main/0257-binary-tree-paths/) | Easy |
 | [0703-kth-largest-element-in-a-stream](https://github.com/psgktp18-rgb/leet_code/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 ## Binary Search Tree
