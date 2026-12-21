@@ -195,6 +195,7 @@
 | [0837-new-21-game](https://github.com/psgktp18-rgb/leet_code/tree/main/0837-new-21-game/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/psgktp18-rgb/leet_code/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1025-divisor-game](https://github.com/psgktp18-rgb/leet_code/tree/main/1025-divisor-game/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/psgktp18-rgb/leet_code/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/psgktp18-rgb/leet_code/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/psgktp18-rgb/leet_code/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
 ## Two Pointers
@@ -255,6 +256,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/psgktp18-rgb/leet_code/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1763-longest-nice-substring](https://github.com/psgktp18-rgb/leet_code/tree/main/1763-longest-nice-substring/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/psgktp18-rgb/leet_code/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/psgktp18-rgb/leet_code/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/psgktp18-rgb/leet_code/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/psgktp18-rgb/leet_code/tree/main/2900-longest-unequal-adjacent-groups-subsequence-i/) | Easy |
