@@ -125,6 +125,7 @@
 | [0258-add-digits](https://github.com/psgktp18-rgb/leet_code/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/psgktp18-rgb/leet_code/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/psgktp18-rgb/leet_code/tree/main/0319-bulb-switcher/) | Medium |
 | [0504-base-7](https://github.com/psgktp18-rgb/leet_code/tree/main/0504-base-7/) | Easy |
 | [0507-perfect-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/psgktp18-rgb/leet_code/tree/main/0509-fibonacci-number/) | Easy |
@@ -414,6 +415,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/psgktp18-rgb/leet_code/tree/main/0292-nim-game/) | Easy |
+| [0319-bulb-switcher](https://github.com/psgktp18-rgb/leet_code/tree/main/0319-bulb-switcher/) | Medium |
 | [1025-divisor-game](https://github.com/psgktp18-rgb/leet_code/tree/main/1025-divisor-game/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
