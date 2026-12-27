@@ -141,6 +141,7 @@
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/psgktp18-rgb/leet_code/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/psgktp18-rgb/leet_code/tree/main/3894-traffic-signal-color/) | Easy |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -275,6 +276,7 @@
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/psgktp18-rgb/leet_code/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/psgktp18-rgb/leet_code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/psgktp18-rgb/leet_code/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -399,6 +401,7 @@
 | [0735-asteroid-collision](https://github.com/psgktp18-rgb/leet_code/tree/main/0735-asteroid-collision/) | Medium |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3461-check-if-digits-are-equal-in-string-after-operations-i/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/psgktp18-rgb/leet_code/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/psgktp18-rgb/leet_code/tree/main/3894-traffic-signal-color/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
