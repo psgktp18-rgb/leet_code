@@ -72,6 +72,7 @@
 | [3842-toggle-light-bulbs](https://github.com/psgktp18-rgb/leet_code/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/psgktp18-rgb/leet_code/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3934-smallest-unique-subarray](https://github.com/psgktp18-rgb/leet_code/tree/main/3934-smallest-unique-subarray/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/psgktp18-rgb/leet_code/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/psgktp18-rgb/leet_code/tree/main/4010-maximize-pair-strength-using-gcd/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -620,4 +621,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/psgktp18-rgb/leet_code/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/psgktp18-rgb/leet_code/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 <!---LeetCode Topics End-->
