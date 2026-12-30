@@ -62,6 +62,7 @@
 | [1720-decode-xored-array](https://github.com/psgktp18-rgb/leet_code/tree/main/1720-decode-xored-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/psgktp18-rgb/leet_code/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/psgktp18-rgb/leet_code/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/psgktp18-rgb/leet_code/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/psgktp18-rgb/leet_code/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/psgktp18-rgb/leet_code/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
@@ -101,6 +102,7 @@
 | [0752-open-the-lock](https://github.com/psgktp18-rgb/leet_code/tree/main/0752-open-the-lock/) | Medium |
 | [0981-time-based-key-value-store](https://github.com/psgktp18-rgb/leet_code/tree/main/0981-time-based-key-value-store/) | Medium |
 | [1763-longest-nice-substring](https://github.com/psgktp18-rgb/leet_code/tree/main/1763-longest-nice-substring/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/psgktp18-rgb/leet_code/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/psgktp18-rgb/leet_code/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/psgktp18-rgb/leet_code/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -266,6 +268,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/psgktp18-rgb/leet_code/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1763-longest-nice-substring](https://github.com/psgktp18-rgb/leet_code/tree/main/1763-longest-nice-substring/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/psgktp18-rgb/leet_code/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/psgktp18-rgb/leet_code/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/psgktp18-rgb/leet_code/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/psgktp18-rgb/leet_code/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/psgktp18-rgb/leet_code/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
@@ -312,6 +315,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/psgktp18-rgb/leet_code/tree/main/0169-majority-element/) | Easy |
 | [0621-task-scheduler](https://github.com/psgktp18-rgb/leet_code/tree/main/0621-task-scheduler/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/psgktp18-rgb/leet_code/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/psgktp18-rgb/leet_code/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
